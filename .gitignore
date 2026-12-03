@@ -1,0 +1,13 @@
+.copilot-azure/
+.azure/
+.github/agents/
+European_Bank.csv
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
